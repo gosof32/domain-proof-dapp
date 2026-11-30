@@ -9,7 +9,7 @@ import {
   checkDomainName as defaultCheckDomainName,
   claimsOf as defaultClaimsOf,
   domainsOf as defaultDomainsOf,
-  getClaimHistory as defaultGetClaimHistory,
+  readClaimHistory as defaultGetClaimHistory,
   isVerified as defaultIsVerified,
   listClaims as defaultListClaims,
   ownerOf as defaultOwnerOf,
